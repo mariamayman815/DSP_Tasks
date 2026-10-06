@@ -565,7 +565,7 @@ constant_label.grid(
 constant_entry = tk.Entry(
     multiply_frame,
     font=("Consolas", 11),
-    bg=ENTRY_COLOR,
+    bg=BUTTON_COLOR,
     fg=TEXT_COLOR,
     insertbackground=TEXT_COLOR,
     justify="center",
