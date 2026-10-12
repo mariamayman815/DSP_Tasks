@@ -142,7 +142,7 @@ def multiply_signal():
 
 title = tk.Label(
     window,
-    text="DSP SIGNAL PROCESSOR",
+    text="Digital SIGNAL PROCESSOR",
     font=("Consolas", 24, "bold"),
     bg=BG_COLOR,
     fg=ACCENT_COLOR
@@ -155,7 +155,7 @@ title.pack(
 
 subtitle = tk.Label(
     window,
-    text="Digital Signal Processing • Task 1",
+    text="DSP • Task 1",
     font=("Consolas", 11),
     bg=BG_COLOR,
     fg=SECONDARY_TEXT
