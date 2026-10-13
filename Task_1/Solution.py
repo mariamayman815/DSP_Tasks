@@ -156,7 +156,6 @@ def display_signal(indices, samples):
     plt.show()
 
 
-
 # ONLY RUN THIS PART WHEN Solution.py IS RUN DIRECTLY
 # ==================================================
 
@@ -224,7 +223,7 @@ if __name__ == "__main__":
     )
 
 
-    # Display Signal1
+    # Display_Signal1
 
     indices, samples = split_signal(signal1)
 
