@@ -1,9 +1,7 @@
 import math
 
 
-# --------------------------------------------------
-# Task 3 - Read Signal File
-# --------------------------------------------------
+
 
 def ReadSignalFile(file_name):
     indices = []
@@ -66,9 +64,7 @@ def DFT(signal):
 
 
 
-# --------------------------------------------------
-# Analyze DFT
-# --------------------------------------------------
+
 
 def AnalyzeDFT(frequency_components, sampling_frequency):
     N = len(frequency_components)
@@ -124,9 +120,6 @@ def AnalyzeDFT(frequency_components, sampling_frequency):
     )
 
 
-# --------------------------------------------------
-# Create Complex Component
-# --------------------------------------------------
 
 def CreateComplexComponent(amplitude, phase):
     real_part = amplitude * math.cos(phase)
@@ -135,9 +128,7 @@ def CreateComplexComponent(amplitude, phase):
     return complex(real_part, imaginary_part)
 
 
-# --------------------------------------------------
-# Modify Amplitude and Phase
-# --------------------------------------------------
+
 
 def ModifyAmplitudeAndPhase(
     frequency_components,
@@ -197,9 +188,7 @@ def ModifyAmplitudeAndPhase(
     return frequency_components
 
 
-# --------------------------------------------------
-# Remove DC Component
-# --------------------------------------------------
+
 
 def RemoveDC(frequency_components):
     if not frequency_components:
@@ -210,9 +199,7 @@ def RemoveDC(frequency_components):
     return frequency_components
 
 
-# --------------------------------------------------
-# IDFT
-# --------------------------------------------------
+
 
 def IDFT(frequencies):
     return FourierTransform(frequencies, inverse=True)
