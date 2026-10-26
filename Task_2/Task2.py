@@ -277,7 +277,7 @@ if __name__ == "__main__":
         "Accumulation Signal 1"
     )
 
-    -
+    
     #  QUANTIZATION TEST CASE 1
     # --------------------------------------------------------
 
@@ -322,3 +322,12 @@ if __name__ == "__main__":
         quant2_quantized_values,
         quant2_errors
     )
+
+
+
+
+
+
+
+
+
