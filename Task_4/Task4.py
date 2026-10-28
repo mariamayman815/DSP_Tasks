@@ -349,6 +349,7 @@ def TestConvolution():
 # ============================================================
 
 if __name__ == "__main__":
+    
     TestMovingAverage()
     TestShiftingAndFolding()
     TestRemoveDC()
