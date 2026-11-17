@@ -3,7 +3,7 @@ from pathlib import Path
 import sys
 
 
-#PATHS
+# PATHS
 # ============================================================
 
 BASE_DIR = Path(__file__).resolve().parent
