@@ -3,7 +3,7 @@ from pathlib import Path
 import sys
 
 
-#                         PATHS
+#PATHS
 # ============================================================
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -35,7 +35,7 @@ from ConvTest import ConvTest
 from CompareSignals import SignalsAreEqual
 
 
-#                    TIME DOMAIN FUNCTIONS
+# TIME DOMAIN FUNCTIONS
 # ============================================================
 
 def MovingAverage(InputSignal, WindowSize):
@@ -148,7 +148,7 @@ def Convolution(
     return OutputIndices, OutputSamples
 
 
-#                   MOVING AVERAGE TESTS
+# MOVING AVERAGE TESTS
 # ============================================================
 
 def CompareMovingAverage(
@@ -231,7 +231,7 @@ def TestMovingAverage():
 
 
 
-#                 SHIFTING AND FOLDING TESTS
+# SHIFTING AND FOLDING TESTS
 # ============================================================
 
 def TestShiftingAndFolding():
@@ -287,7 +287,7 @@ def TestShiftingAndFolding():
 
 
 
-#                       REMOVE DC TEST
+#REMOVE DC TEST
 # ============================================================
 
 def TestRemoveDC():
@@ -311,7 +311,7 @@ def TestRemoveDC():
 
 
 
-#                      CONVOLUTION TEST
+#CONVOLUTION TEST
 # ============================================================
 
 def TestConvolution():
@@ -345,7 +345,7 @@ def TestConvolution():
 
 
 
-#                         RUN TESTS
+# RUN TESTS
 # ============================================================
 
 if __name__ == "__main__":
