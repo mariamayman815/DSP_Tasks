@@ -9,16 +9,21 @@ def DerivativeSignal():
     """
   
     FirstDrev = []
-    for i in range(len(InputSignal) - 1):
-        FirstDrev.append(InputSignal[i + 1] - InputSignal[i])
 
-    SecondDrev = []
-    for i in range(1, len(InputSignal) - 1):
-        SecondDrev.append(
-            InputSignal[i + 1] - 2 * InputSignal[i] + InputSignal[i - 1]
+    for i in range(1, len(InputSignal)):
+        FirstDrev.append(
+            InputSignal[i] - InputSignal[i - 1]
         )
     
     
+    SecondDrev = []
+    
+    for i in range(1, len(InputSignal) - 1):
+        SecondDrev.append(
+            InputSignal[i + 1]
+            - 2 * InputSignal[i]
+            + InputSignal[i - 1]
+        )
     
     
     """

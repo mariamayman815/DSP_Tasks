@@ -3,6 +3,10 @@ from pathlib import Path
 import sys
 
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 5a1b63b (slight changes in task_4)
 # PATHS
 # ============================================================
 
@@ -24,6 +28,9 @@ DC_DIR = (
 
 
 
+# REQUIRED IMPORTS
+# ============================================================
+
 sys.path.append(str(TASK1_DIR))
 sys.path.append(str(SHIFT_FOLD_DIR))
 sys.path.append(str(CONVOLUTION_DIR))
@@ -35,14 +42,26 @@ from ConvTest import ConvTest
 from CompareSignals import SignalsAreEqual
 
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 5a1b63b (slight changes in task_4)
 # TIME DOMAIN FUNCTIONS
 # ============================================================
 
 def MovingAverage(InputSignal, WindowSize):
+
+    if not isinstance(WindowSize, int) or WindowSize <= 0:
+        raise ValueError("WindowSize must be a positive integer")
+
+    if WindowSize > len(InputSignal):
+        raise ValueError("WindowSize cannot exceed signal length")
+
     OutputIndices = []
     OutputSamples = []
 
     for i in range(len(InputSignal) - WindowSize + 1):
+
         average = sum(
             InputSignal[i:i + WindowSize]
         ) / WindowSize
@@ -51,6 +70,43 @@ def MovingAverage(InputSignal, WindowSize):
         OutputSamples.append(average)
 
     return OutputIndices, OutputSamples
+
+
+def FirstDerivative(InputIndices, InputSamples):
+    if len(InputIndices) != len(InputSamples):
+        raise ValueError("Indices and Samples must have the same length")
+
+    OutputIndices = []
+    OutputSamples = []
+
+    for i in range(1, len(InputSamples)):
+        OutputIndices.append(InputIndices[i])
+
+        OutputSamples.append(
+            InputSamples[i] - InputSamples[i - 1]
+        )
+
+    return OutputIndices, OutputSamples
+
+
+def SecondDerivative(InputIndices, InputSamples):
+    if len(InputIndices) != len(InputSamples):
+        raise ValueError("Indices and Samples must have the same length")
+
+    OutputIndices = []
+    OutputSamples = []
+
+    for i in range(1, len(InputSamples) - 1):
+        OutputIndices.append(InputIndices[i])
+
+        OutputSamples.append(
+            InputSamples[i + 1]
+            - 2 * InputSamples[i]
+            + InputSamples[i - 1]
+        )
+
+    return OutputIndices, OutputSamples
+
 
 
 def ShiftSignal(InputIndices, InputSamples, k):
@@ -148,6 +204,10 @@ def Convolution(
     return OutputIndices, OutputSamples
 
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 5a1b63b (slight changes in task_4)
 # MOVING AVERAGE TESTS
 # ============================================================
 
@@ -287,7 +347,11 @@ def TestShiftingAndFolding():
 
 
 
+<<<<<<< HEAD
 #REMOVE DC TEST
+=======
+# REMOVE DC TEST
+>>>>>>> 5a1b63b (slight changes in task_4)
 # ============================================================
 
 def TestRemoveDC():
@@ -311,7 +375,11 @@ def TestRemoveDC():
 
 
 
+<<<<<<< HEAD
 #CONVOLUTION TEST
+=======
+# CONVOLUTION TEST
+>>>>>>> 5a1b63b (slight changes in task_4)
 # ============================================================
 
 def TestConvolution():
@@ -345,12 +413,18 @@ def TestConvolution():
 
 
 
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> 5a1b63b (slight changes in task_4)
 # RUN TESTS
 # ============================================================
 
 if __name__ == "__main__":
-    
     TestMovingAverage()
     TestShiftingAndFolding()
     TestRemoveDC()
     TestConvolution()
+
+
