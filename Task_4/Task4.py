@@ -3,10 +3,8 @@ from pathlib import Path
 import sys
 
 
-<<<<<<< HEAD
-=======
+# PATHS
 
->>>>>>> 5a1b63b (slight changes in task_4)
 # PATHS
 # ============================================================
 
@@ -42,10 +40,8 @@ from ConvTest import ConvTest
 from CompareSignals import SignalsAreEqual
 
 
-<<<<<<< HEAD
-=======
+# TIME DOMAIN FUNCTIONS
 
->>>>>>> 5a1b63b (slight changes in task_4)
 # TIME DOMAIN FUNCTIONS
 # ============================================================
 
@@ -204,10 +200,8 @@ def Convolution(
     return OutputIndices, OutputSamples
 
 
-<<<<<<< HEAD
-=======
+# MOVING AVERAGE TESTS
 
->>>>>>> 5a1b63b (slight changes in task_4)
 # MOVING AVERAGE TESTS
 # ============================================================
 
@@ -292,6 +286,7 @@ def TestMovingAverage():
 
 
 # SHIFTING AND FOLDING TESTS
+# SHIFTING AND FOLDING TESTS
 # ============================================================
 
 def TestShiftingAndFolding():
@@ -347,11 +342,8 @@ def TestShiftingAndFolding():
 
 
 
-<<<<<<< HEAD
 #REMOVE DC TEST
-=======
 # REMOVE DC TEST
->>>>>>> 5a1b63b (slight changes in task_4)
 # ============================================================
 
 def TestRemoveDC():
@@ -375,11 +367,8 @@ def TestRemoveDC():
 
 
 
-<<<<<<< HEAD
 #CONVOLUTION TEST
-=======
 # CONVOLUTION TEST
->>>>>>> 5a1b63b (slight changes in task_4)
 # ============================================================
 
 def TestConvolution():
@@ -413,11 +402,9 @@ def TestConvolution():
 
 
 
-<<<<<<< HEAD
-=======
+# RUN TESTS
 
 
->>>>>>> 5a1b63b (slight changes in task_4)
 # RUN TESTS
 # ============================================================
 
