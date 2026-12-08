@@ -4,8 +4,6 @@ import sys
 
 
 # PATHS
-
-# PATHS
 # ============================================================
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -39,8 +37,6 @@ from Shift_Fold_Signal import Shift_Fold_Signal
 from ConvTest import ConvTest
 from CompareSignals import SignalsAreEqual
 
-
-# TIME DOMAIN FUNCTIONS
 
 # TIME DOMAIN FUNCTIONS
 # ============================================================
@@ -201,8 +197,6 @@ def Convolution(
 
 
 # MOVING AVERAGE TESTS
-
-# MOVING AVERAGE TESTS
 # ============================================================
 
 def CompareMovingAverage(
@@ -286,7 +280,6 @@ def TestMovingAverage():
 
 
 # SHIFTING AND FOLDING TESTS
-# SHIFTING AND FOLDING TESTS
 # ============================================================
 
 def TestShiftingAndFolding():
@@ -342,7 +335,6 @@ def TestShiftingAndFolding():
 
 
 
-#REMOVE DC TEST
 # REMOVE DC TEST
 # ============================================================
 
@@ -367,7 +359,7 @@ def TestRemoveDC():
 
 
 
-#CONVOLUTION TEST
+
 # CONVOLUTION TEST
 # ============================================================
 
@@ -402,7 +394,6 @@ def TestConvolution():
 
 
 
-# RUN TESTS
 
 
 # RUN TESTS
