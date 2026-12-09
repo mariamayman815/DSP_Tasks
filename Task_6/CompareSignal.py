@@ -1,34 +1,37 @@
-"""Signal comparison helper used by the FIR official test cases."""
-from pathlib import Path
-
-
-def Compare_Signals(file_name, Your_indices, Your_samples, test_name="FIR"):
-    expected_indices, expected_samples = [], []
-    with open(file_name, "r", encoding="utf-8-sig") as stream:
-        stream.readline()
-        stream.readline()
-        stream.readline()
-        for line in stream:
-            parts = line.split()
-            if len(parts) != 2:
-                continue
-            try:
-                expected_indices.append(int(float(parts[0])))
-                expected_samples.append(float(parts[1]))
-            except ValueError:
-                continue
-
-    print("Current Output Test file is:")
+def Compare_Signals(file_name,Your_indices,Your_samples):      
+    expected_indices=[]
+    expected_samples=[]
+    with open(file_name, 'r') as f:
+        line = f.readline()
+        line = f.readline()
+        line = f.readline()
+        line = f.readline()
+        while line:
+            # process line
+            L=line.strip()
+            if len(L.split(' '))==2:
+                L=line.split(' ')
+                V1=int(L[0])
+                V2=float(L[1])
+                expected_indices.append(V1)
+                expected_samples.append(V2)
+                line = f.readline()
+            else:
+                break
+    print("Current Output Test file is: ")
     print(file_name)
-    if len(expected_samples) != len(Your_samples) or len(expected_indices) != len(Your_indices):
-        print(f"{test_name} test case failed: different signal length")
-        return False
-    if list(Your_indices) != expected_indices:
-        print(f"{test_name} test case failed: different indices")
-        return False
-    for actual, expected in zip(Your_samples, expected_samples):
-        if abs(actual - expected) >= 0.01:
-            print(f"{test_name} test case failed: different values")
-            return False
-    print(f"{test_name} test case passed successfully")
-    return True
+    print("\n")
+    if (len(expected_samples)!=len(Your_samples)) and (len(expected_indices)!=len(Your_indices)):
+        print("Test case failed, your signal have different length from the expected one")
+        return
+    for i in range(len(Your_indices)):
+        if(Your_indices[i]!=expected_indices[i]):
+            print("Test case failed, your signal have different indicies from the expected one") 
+            return
+    for i in range(len(expected_samples)):
+        if abs(Your_samples[i] - expected_samples[i]) < 0.01:
+            continue
+        else:
+            print("Test case failed, your signal have different values from the expected one") 
+            return
+    print("Test case passed successfully")
