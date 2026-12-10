@@ -202,4 +202,4 @@ Run each command from the repository root so that the task folders and their rel
 
 The task folders include text files used as signal inputs, expected outputs, filter specifications, and test data. Keep these files in their existing folders because the Python scripts use relative paths to access them.
 
----
+
