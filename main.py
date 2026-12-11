@@ -1,4 +1,3 @@
-"""DSP Studio - dark multi-page signal processing application."""
 import os, matplotlib, subprocess, sys, tkinter as tk
 from pathlib import Path
 from tkinter import ttk, filedialog, messagebox
@@ -15,7 +14,7 @@ matplotlib.rcParams.update({
     "text.color": FG, "axes.labelcolor": FG, "xtick.color": MUTED, "ytick.color": MUTED,
     "grid.color": "#2b424a", "axes.prop_cycle": matplotlib.cycler(color=["#2dd4bf", "#fbbf24", "#ff8fab"])})
 
-library = {}   # name -> (indices, samples); shared by all pages
+library = {}   # name -> (indices, samples) shared by all pages
 
 
 def aligned(a, b):
