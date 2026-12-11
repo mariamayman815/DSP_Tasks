@@ -1,19 +1,42 @@
 # Digital Signal Processing (DSP) Tasks
 
-A collection of Python implementations for core Digital Signal Processing concepts. The repository contains six tasks, including signal operations, Fourier analysis, time-domain processing, correlation, and FIR filter design. GUI scripts are provided for interactive use.
+A collection of Python implementations for core Digital Signal Processing concepts. The repository contains six tasks, including signal operations, Fourier analysis, time-domain processing, correlation, and FIR filter design. All six tasks are combined in **DSP Studio** (`main.py`), a dark-themed multi-page application. The separate GUI script of each task is still available.
 
 ## Table of Contents
 
+- [DSP Studio](#dsp-studio)
 - [Project Structure](#project-structure)
 - [Tasks Overview](#tasks-overview)
 - [Requirements](#requirements)
 - [How to Run](#how-to-run)
 - [Input and Test Files](#input-and-test-files)
 
+## DSP Studio
+
+```bash
+python main.py
+```
+
+The home page opens a separate page for each tool:
+
+| Page | What it does |
+|---|---|
+| Signals | Load signal files and view continuous and discrete plots |
+| Arithmetic | Add, subtract, multiply by a constant, square, normalize, accumulate |
+| Quantization | Quantize by levels or bits, with encoded values and error |
+| Frequency | DFT, IDFT, dominant frequencies, amplitude/phase editing, DC removal |
+| Time Domain | Moving average, derivatives, shifting, folding, DC removal, convolution |
+| Correlation | Cross, auto and periodic correlation, time delay analysis |
+| FIR Filters | Design low-pass, high-pass, band-pass and band-stop filters and apply them |
+| Self Check | Run the test routines of all six tasks |
+
+Sample signals are loaded at start-up, and any result can be reused in another tool or saved to a file.
+
 ## Project Structure
 
 ```text
 DSP_Tasks/
+├── main.py
 ├── Task_1/
 │   ├── input/
 │   ├── output/
@@ -190,16 +213,18 @@ python -m pip install matplotlib
    python -m pip install matplotlib
    ```
 
-4. Run the GUI script for the task you want to use. For example:
+4. Run DSP Studio:
 
    ```bash
-   python Task_6/GUI6.py
+   python main.py
    ```
+
+To open a single task instead, run its GUI script, for example `python Task_6/GUI6.py`.
 
 Run each command from the repository root so that the task folders and their relative test-file paths can be resolved.
 
 ## Input and Test Files
 
-The task folders include text files used as signal inputs, expected outputs, filter specifications, and test data. Keep these files in their existing folders because the Python scripts use relative paths to access them.
+The task folders include text files used as signal inputs, expected outputs, filter specifications, and test data. Keep these files in their existing folders because `main.py` and the task scripts rely on them.
 
-
+---
